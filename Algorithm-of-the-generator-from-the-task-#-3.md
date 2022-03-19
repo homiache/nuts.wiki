@@ -20,7 +20,7 @@ When the generator's `next` method is called again do the same. Now everything h
 
 And now, when the `next` method is called in a third time we return the latest element of blue iterator. Thats why we decrease the slice. 
 
-![image](https://user-images.githubusercontent.com/100802205/159130980-d4a2e517-9530-4963-bd47-c9da91629efa.png)
+![image](https://user-images.githubusercontent.com/100802205/159131734-33fc823d-c7bd-40fd-af32-fc348cbd102a.png)
 
 Well, we can keep doing these steps until the slice length is zero. 
 
