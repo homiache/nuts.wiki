@@ -8,17 +8,17 @@ At first we should create a slice with the first element of each iterable.
 
 ![image](https://user-images.githubusercontent.com/100802205/159130283-703ed752-95ff-4250-91fd-337d4cf4a9ee.png)
 
-When the generator's `next` method is called, we check that our slice is not empty and return the min element from the slice.
+When the generator's `next` method is called, we:
 
-![image](https://user-images.githubusercontent.com/100802205/159130430-ad98141c-bc94-46f8-9fbd-d91c16ce08d8.png)
+- Check that our slice is not empty. 
+- Return the min element from the slice.
+- Fill the freed space with the next value of the corresponding iterable (yellow). 
 
-Fill the freed space with the next value of the corresponding iterable (yellow). 
-
-![image](https://user-images.githubusercontent.com/100802205/159130518-6259d1f2-a040-4266-8239-b3a823ace16b.png)
+![image](https://user-images.githubusercontent.com/100802205/159131428-4d99e126-ddab-4cc8-9661-80ef92a53726.png)
 
 When the generator's `next` method is called again do the same. Now everything happens with the red iterable.
 
-![image](https://user-images.githubusercontent.com/100802205/159130682-c885dd99-94a5-4e1f-b235-e2422673614d.png)
+![image](https://user-images.githubusercontent.com/100802205/159131599-6e426834-4632-4c54-ac47-5709d40aa10f.png)
 
 And now, when the `next` method is called in a third time we return the latest element of blue iterator. Thats why we decrease the slice. 
 
