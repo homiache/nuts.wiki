@@ -2,7 +2,7 @@ Let's say we have three iterables as an input for the generator: yellow iterable
 
 ![image](https://user-images.githubusercontent.com/100802205/159130233-0cd770a2-f0fb-4ce2-b5f4-4f405626fb79.png)
 
-At first we should create a slice with the first element of each iterable.
+At first we should create a slice with the first element of each iterable. So the slice length is 3 (elements).
 
 ![image](https://user-images.githubusercontent.com/100802205/159130283-703ed752-95ff-4250-91fd-337d4cf4a9ee.png)
 
