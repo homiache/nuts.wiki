@@ -1,5 +1,3 @@
-# Algorithm of the generator from the task # 3
-
 Let's say we have three iterables as an input for the generator: yellow iterable, red iterable and blue iterable.
 
 ![image](https://user-images.githubusercontent.com/100802205/159130233-0cd770a2-f0fb-4ce2-b5f4-4f405626fb79.png)
